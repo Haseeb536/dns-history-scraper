@@ -1,0 +1,22 @@
+# Secrets & runtime cache
+cookies.json
+proxies.yaml
+
+# Output files
+success.txt
+failed.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.db

@@ -1,0 +1,19 @@
+# Copy this file to proxies.yaml and fill in your own credentials.
+# Never commit proxies.yaml — it is listed in .gitignore.
+
+enabled: false
+host: your-proxy-host.example.com
+port: 5000
+client_id: YOUR_CLIENT_ID
+password: YOUR_PASSWORD
+country: Netherlands
+session_count: 3
+session_prefix: session
+
+proxy_lines:
+  - your-proxy-host.example.com:5000:client-YOUR_CLIENT_ID-country-Netherlands:YOUR_PASSWORD
+  - your-proxy-host.example.com:5000:client-YOUR_CLIENT_ID-country-Other:YOUR_PASSWORD
+
+# FlareSolverr — used to auto-fetch Cloudflare cookies (HTTP API)
+# docker run -d --name flaresolverr -p 8191:8191 ghcr.io/flaresolverr/flaresolverr:latest
+flaresolverr_url: "http://localhost:8191/v1"
